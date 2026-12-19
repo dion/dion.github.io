@@ -20,8 +20,8 @@
 
 <p>AstroTarot funciona sin cuenta. Si no inicias sesión, todo lo que escribes se queda en tu dispositivo. Si inicias
 sesión, guardamos en nuestro servidor solo lo necesario para tu cuenta, tu suscripción y, si eres suscriptora o
-suscriptor, la sincronización entre tus dispositivos. No vendemos tus datos, no mostramos publicidad y no usamos
-analíticas ni rastreo.</p>
+suscriptor, la sincronización entre tus dispositivos. No vendemos tus datos, no mostramos publicidad y no te
+rastreamos. Solo medimos el uso de la app de forma anónima y recibimos informes de fallos, como se explica abajo.</p>
 
 <h2>Lo que se queda en tu dispositivo</h2>
 <p>Los perfiles (nombre, fecha, hora y lugar de nacimiento), las lecturas de tarot con su pregunta y sus notas, y tus
@@ -51,17 +51,33 @@ permiso.</p>
 suscripción en todos tus dispositivos guardamos los datos de la compra que nos envía la tienda: el producto, los
 identificadores de la transacción, el estado y la fecha de renovación o de fin.</p>
 
+<h2>Uso anónimo de la app</h2>
+<p>Para saber qué partes ayudan y cuáles no, la app envía a nuestro servidor datos de uso sin tu nombre ni tu cuenta:
+un identificador al azar creado al instalarla, la versión de la app, el sistema y el modelo del teléfono, el idioma, y
+qué haces en ella (por ejemplo: abriste la app y cuánto tardó, viste una pantalla, hiciste una lectura y de qué tipo,
+respondiste "¿Te ayudó a entender?", viste la pantalla de Premium). Nunca enviamos tus preguntas, notas, nombres ni
+datos de nacimiento. Se guardan 400 días y no se comparten ni se venden. Al reinstalar la app, el identificador
+cambia.</p>
+
+<h2>Informes de fallos</h2>
+<p>Si la app se cierra por un error, envía un informe del fallo a Firebase Crashlytics, un servicio de Google que lo
+procesa por nosotros: qué parte del código falló, la versión de la app y del sistema, el modelo del teléfono, y datos
+técnicos del momento (memoria, espacio libre). Incluye un identificador al azar de Crashlytics, no tu nombre ni tu
+cuenta. Lo usamos solo para corregir errores; Google lo guarda 90 días.</p>
+
 <h2>Dónde se guardan y quién nos ayuda</h2>
 <p>Nuestro servidor funciona en Amazon Web Services, en Estados Unidos (región de Virginia del Norte). Los datos se
 cifran en tránsito y en reposo. Si vives fuera de Estados Unidos, tus datos se transfieren a ese país con las
 garantías de las cláusulas contractuales tipo de AWS. Los proveedores que tratan datos por nosotros son Amazon Web
-Services (servidor y cuentas), Apple y Google (inicio de sesión y pagos). No compartimos tus datos con nadie más,
+Services (servidor, cuentas y datos de uso), Apple y Google (inicio de sesión y pagos) y Google Firebase
+Crashlytics (informes de fallos). No compartimos tus datos con nadie más,
 salvo que la ley nos obligue.</p>
 
 <h2>Cuánto tiempo los guardamos</h2>
 <p>Guardamos los datos de tu cuenta mientras la tengas. Cuando borras un perfil o una lectura, borramos su contenido
 del servidor y conservamos solo una marca sin datos personales durante 90 días, para que no reaparezca en tus otros
-dispositivos. Los registros técnicos del servidor se borran a los 30 días.</p>
+dispositivos. Los registros técnicos del servidor se borran a los 30 días, los datos de uso anónimos a los 400 días y
+los informes de fallos a los 90 días.</p>
 
 <h2>Tus derechos y cómo borrar tus datos</h2>
 <p>Puedes borrar perfiles y lecturas dentro de la app. En la página de cuenta puedes <strong>eliminar tu cuenta</strong>:
@@ -90,7 +106,8 @@ de lanzar el cambio y lo indicaremos en la app.</p>
 
 <p>AstroTarot works without an account. If you don't sign in, everything you enter stays on your device. If you sign
 in, our server keeps only what is needed for your account, your subscription and, for subscribers, sync between your
-devices. We don't sell your data, show ads, or use analytics or tracking.</p>
+devices. We don't sell your data, show ads, or track you. We only measure app usage anonymously and receive crash
+reports, as explained below.</p>
 
 <h2>What stays on your device</h2>
 <p>Profiles (name, birth date, time and place), tarot readings with their question and notes, and your settings are
@@ -118,16 +135,30 @@ profile or that the person agrees. Please only save other people's birth details
 subscription on all your devices we keep the purchase details the store sends us: the product, transaction
 identifiers, status, and the renewal or end date.</p>
 
+<h2>Anonymous app usage</h2>
+<p>To learn which parts help and which don't, the app sends usage data to our server without your name or account: a
+random id made when you install it, the app version, the phone's system and model, the language, and what you do in
+the app (for example: you opened it and how long that took, viewed a screen, did a reading and of which kind,
+answered "Did this help you understand?", saw the Premium screen). We never send your questions, notes, names or
+birth details. It is kept for 400 days and is not shared or sold. Reinstalling the app changes the id.</p>
+
+<h2>Crash reports</h2>
+<p>If the app closes because of an error, it sends a crash report to Firebase Crashlytics, a Google service that
+processes it for us: which part of the code failed, the app and system version, the phone model, and technical
+details from that moment (memory, free space). It includes a random Crashlytics id, not your name or account. We use
+it only to fix bugs; Google keeps it for 90 days.</p>
+
 <h2>Where it is stored, and who helps us</h2>
 <p>Our server runs on Amazon Web Services in the United States (Northern Virginia region). Data is encrypted in
 transit and at rest. If you live outside the United States, your data is transferred there under AWS's standard
-contractual clauses. The providers that process data for us are Amazon Web Services (server and accounts), and Apple
-and Google (sign-in and payments). We share your data with no one else unless the law requires it.</p>
+contractual clauses. The providers that process data for us are Amazon Web Services (server, accounts and usage data),
+Apple and Google (sign-in and payments), and Google Firebase Crashlytics (crash reports). We share your data with no one else unless the law requires it.</p>
 
 <h2>How long we keep it</h2>
 <p>We keep your account data for as long as you have the account. When you delete a profile or a reading, we delete
 its content from the server and keep only a marker with no personal data for 90 days, so it doesn't come back on your
-other devices. Server technical logs are deleted after 30 days.</p>
+other devices. Server technical logs are deleted after 30 days, anonymous usage data after 400 days, and crash
+reports after 90 days.</p>
 
 <h2>Your rights and deleting your data</h2>
 <p>You can delete profiles and readings in the app. On the account page you can <strong>delete your account</strong>:
